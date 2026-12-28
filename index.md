@@ -14,14 +14,15 @@ Brinemates is a live wallpaper app made by Boot & Barrel Studio (United Kingdom)
 
 ## What it saves on your phone
 
-- **Your tank:** how many brinemates you have, and each one's size, position and colour, so they are still there next time.
+- **Your tank:** how many brinemates you have, each one's size, position and colour, how well fed it is and how close it is to having a baby, and where the plants are. This is so your tank is still there next time.
+- **When your tank last grew:** a date and time, so your brinemates can catch up on their growing while the app is closed.
 - **One setting:** whether a tap scatters or feeds them.
 
 If you uninstall Brinemates, or clear its data, these are deleted. Brinemates is set not to use Android's automatic app backup. If you move to a new phone, some phone makers' transfer tools may still copy app data across. We never see it.
 
 ## What it looks at while it runs
 
-- **Date, time and time zone:** to match the light in the tank to roughly when the sun rises and sets near you. It uses a list of cities built into the app, not your location.
+- **Date, time and time zone:** to work out how much your brinemates have grown, and to match the light in the tank to roughly when the sun rises and sets near you. It uses a list of cities built into the app, not your location.
 - **Whether the phone is locked:** to make the lock screen clock easier to read.
 - **Battery saver:** to draw less often when it is on.
 - **Whether Brinemates is your current wallpaper:** to show the right wording on a button.
